@@ -30,7 +30,7 @@ If you intend to use it in command-line, add the appropriate exes (`convert` and
 
 * __from GrafX2__, simply click on the "Fx" button in the GUI and navigate to the folder where you saved `PictOric.lua` and double click on it.
   
-  <img src="./docs/images/lena.png" alt="PictOric GrafX2 usage">
+  <img src="./docs/images/grafx2-script-selection.png" alt="Selecting the PictOric script in GrafX2">
   
   Conversion takes typically around 20secs on modern machines (by 2020 standards ;) ).
 

@@ -14,7 +14,7 @@ Image conversion tool for the [Oric](https://en.wikipedia.org/wiki/Oric) machine
 	* Adds a basic loader in the TAP file (*on* by default, see code).\
 	  You just then need to type `CLOAD ""` to load and display the picture on the machine.
 	* Starts an emulator on the generated TAP file when the conversion finishes (*off* by default, see code).
-	  <img src="http://forum.defence-force.org/download/file.php?id=1672&t=1">
+	  <img src="./docs/images/lena-converted.png" alt="PictOric conversion example">
 
 ## Installation
 
@@ -30,7 +30,7 @@ If you intend to use it in command-line, add the appropriate exes (`convert` and
 
 * __from GrafX2__, simply click on the "Fx" button in the GUI and navigate to the folder where you saved `PictOric.lua` and double click on it.
   
-  <img src="http://forum.defence-force.org/download/file.php?id=1775&t=1">
+  <img src="./docs/images/lena.png" alt="PictOric GrafX2 usage">
   
   Conversion takes typically around 20secs on modern machines (by 2020 standards ;) ).
 
@@ -52,15 +52,14 @@ If you intend to use it in command-line, add the appropriate exes (`convert` and
 The discussion about this algorithm takes place on the [Defence-Force forum](http://forum.defence-force.org/viewtopic.php?p=20025#p20025)
 
 ## Samples
-<img src="http://forum.defence-force.org/download/file.php?id=1700"> <img src="http://forum.defence-force.org/download/file.php?id=1719">
-<img src="http://forum.defence-force.org/download/file.php?id=1698"> <img src="http://forum.defence-force.org/download/file.php?id=1718">
-<img src="http://forum.defence-force.org/download/file.php?id=1717"> <img src="http://forum.defence-force.org/download/file.php?id=1763">
-<img src="http://forum.defence-force.org/download/file.php?id=2085"> <img src="http://forum.defence-force.org/download/file.php?id=2084">
-<img src="http://forum.defence-force.org/download/file.php?id=1702">
+<img src="./docs/images/lena.png" alt="Lena source"> <img src="./docs/images/lena-converted.png" alt="Lena converted">
+<img src="./docs/images/mire.png" alt="Mire source"> <img src="./docs/images/mire-converted.png" alt="Mire converted">
+<img src="./docs/images/homer.png" alt="Homer source"> <img src="./docs/images/homer-converted.png" alt="Homer converted">
+<img src="./docs/images/rihanna.png" alt="Rihanna source"> <img src="./docs/images/rihanna-converted.png" alt="Rihanna converted">
+<img src="./docs/images/forest_dragon.png" alt="Forest dragon source"> <img src="./docs/images/forest_dragon-converted.png" alt="Forest dragon converted">
+<img src="./docs/images/seashell.png" alt="Seashell source"> <img src="./docs/images/seashell-converted.png" alt="Seashell converted">
 
 Source | Converted
 ---|----
-<img with="65%" height="65%" src="http://forum.defence-force.org/download/file.php?id=1663&t=1"> | <img src="http://forum.defence-force.org/download/file.php?id=1660">
-<img halign="center" with="135%" height="135%" src="http://forum.defence-force.org/download/file.php?id=1678"> | <img src="http://forum.defence-force.org/download/file.php?id=1680">
-
-<img src="http://forum.defence-force.org/download/file.php?id=1840">
+<img width="65%" src="./docs/images/source.png" alt="Source example"> | <img src="./docs/images/source-converted.png" alt="Converted example">
+<img width="135%" src="./docs/images/lena.png" alt="Another source example"> | <img src="./docs/images/lena-converted.png" alt="Another converted example">

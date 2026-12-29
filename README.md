@@ -35,11 +35,13 @@ If you intend to use it in command-line, add the appropriate exes (`convert` and
 
 * __from GrafX2__, simply click on the "Fx" button in the GUI and navigate to the folder where you saved `PictOric.lua` and double click on it.
   
-  <img src="./docs/images/lena.png" alt="PictOric GrafX2 usage">
+  <img src="./docs/images/grafx2-script-selection.png" alt="Selecting the PictOric script in GrafX2">
   
   Conversion takes typically around 20secs on modern machines (by 2020 standards ;) ).
   
   If you press the "x" key while pushing the "Run" button a Window will pop up allowing you to enable the **AIC Mode** or the **Ordered dithering mode** as well as changing various configuration parameters (see below.) These parameters will be reused the next time you run the tool (even on the command line). If you want to tweek other parameters, just select the "Extra settings" entry and press "Ok". Another window will appear with even more parameters to change. In case you want to revert to the default settings, check the "Reset all to defaults" entry and press Ok. If you don't want you changes to be applied, just press the "Cancel" button, otherwise the "Ok" button applies and saves the settings to disk. 
+
+  <img src="./docs/images/grafx2-aic-mode.png" alt="PictOric AIC mode settings in GrafX2">
 
 * __from the command line__, just run:
   
